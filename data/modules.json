@@ -1,0 +1,36 @@
+{
+  "game": "HirePeaks Concept Quest",
+  "description": "Adaptive onboarding quiz built from the HirePeaks Recruiter Cheat Sheet. Three levels per concept; Level 3 requires a standard question plus a deep mastery check.",
+  "levels": {
+    "1": "Basics",
+    "2": "Practitioner",
+    "3": "Expert"
+  },
+  "modules": [
+    {
+      "id": "visa-foundations",
+      "title": "Visa Foundations",
+      "file": "data/questions/01-visa-foundations.json"
+    },
+    {
+      "id": "compliance-paperwork",
+      "title": "Compliance & Paperwork",
+      "file": "data/questions/02-compliance-paperwork.json"
+    },
+    {
+      "id": "daily-operations",
+      "title": "Daily Operations",
+      "file": "data/questions/03-daily-operations.json"
+    },
+    {
+      "id": "quality-outreach",
+      "title": "Quality & Outreach",
+      "file": "data/questions/04-quality-outreach.json"
+    },
+    {
+      "id": "interviews-communication",
+      "title": "Interviews & Communication",
+      "file": "data/questions/05-interviews-communication.json"
+    }
+  ]
+}
